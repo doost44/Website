@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Graphic design portfolio showcasing branding, print, and digital design work." />
+  <title>Alex Rivera — Graphic Designer</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="nav-header" id="nav-header">
+    <nav class="nav-container">
+      <a href="#hero" class="nav-logo">AR</a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#work" class="nav-link">Work</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <p class="hero-label">Graphic Designer &amp; Visual Storyteller</p>
+      <h1 class="hero-title">Alex Rivera</h1>
+      <p class="hero-subtitle">I craft bold identities, compelling visuals, and thoughtful designs that connect brands with the people who matter most.</p>
+      <div class="hero-actions">
+        <a href="#work" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Get in Touch</a>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator" aria-hidden="true">
+      <span></span>
+    </div>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section class="section" id="work">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Selected Work</p>
+        <h2 class="section-title">Projects</h2>
+      </div>
+
+      <!-- Filter -->
+      <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+        <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+        <button class="filter-btn" data-filter="branding" role="tab" aria-selected="false">Branding</button>
+        <button class="filter-btn" data-filter="print" role="tab" aria-selected="false">Print</button>
+        <button class="filter-btn" data-filter="digital" role="tab" aria-selected="false">Digital</button>
+        <button class="filter-btn" data-filter="illustration" role="tab" aria-selected="false">Illustration</button>
+      </div>
+
+      <!-- Portfolio Grid -->
+      <div class="portfolio-grid" id="portfolio-grid">
+
+        <article class="portfolio-item" data-category="branding">
+          <div class="portfolio-image" style="background-color: #1a1a2e;">
+            <div class="portfolio-placeholder" aria-hidden="true">
+              <svg viewBox="0 0 120 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="10" y="15" width="60" height="50" rx="4" fill="#e94560" opacity="0.9"/>
+                <rect x="50" y="25" width="60" height="35" rx="4" fill="#0f3460" opacity="0.9"/>
+                <text x="20" y="44" font-size="14" fill="white" font-family="sans-serif" font-weight="bold">NOVA</text>
+              </svg>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-category">Branding</span>
+            <h3 class="portfolio-title">Nova Tech — Brand Identity</h3>
+            <p class="portfolio-desc">Complete visual identity system including logo, typography, color palette, and brand guidelines for a tech startup.</p>
+          </div>
+        </article>
+
+        <article class="portfolio-item" data-category="print">
+          <div class="portfolio-image" style="background-color: #f5e6d3;">
+            <div class="portfolio-placeholder" aria-hidden="true">
+              <svg viewBox="0 0 120 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="20" y="10" width="50" height="65" rx="2" fill="white" stroke="#c8a97e" stroke-width="1"/>
+                <rect x="28" y="20" width="34" height="4" rx="1" fill="#2d2d2d"/>
+                <rect x="28" y="28" width="24" height="2" rx="1" fill="#888"/>
+                <rect x="28" y="34" width="30" height="2" rx="1" fill="#888"/>
+                <rect x="28" y="40" width="20" height="2" rx="1" fill="#888"/>
+                <rect x="28" y="50" width="34" height="16" rx="1" fill="#c8a97e" opacity="0.5"/>
+              </svg>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-category">Print</span>
+            <h3 class="portfolio-title">Bloom Café — Menu &amp; Collateral</h3>
+            <p class="portfolio-desc">Editorial-inspired menu design, table cards, and printed collateral for an artisan café in the heart of the city.</p>
+          </div>
+        </article>
+
+        <article class="portfolio-item" data-category="digital">
+          <div class="portfolio-image" style="background-color: #0d1b2a;">
+            <div class="portfolio-placeholder" aria-hidden="true">
+              <svg viewBox="0 0 120 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="15" y="10" width="90" height="55" rx="3" fill="#1b2838"/>
+                <rect x="22" y="18" width="76" height="38" rx="2" fill="#1a3a5c"/>
+                <circle cx="60" cy="37" r="12" fill="#00b4d8" opacity="0.8"/>
+                <path d="M55 33 L55 41 L67 37 Z" fill="white"/>
+                <rect x="30" y="62" width="60" height="4" rx="2" fill="#3a3a5c"/>
+              </svg>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-category">Digital</span>
+            <h3 class="portfolio-title">Pulse — Social Media Campaign</h3>
+            <p class="portfolio-desc">A cohesive multi-platform social media campaign with motion graphics, story templates, and post layouts.</p>
+          </div>
+        </article>
+
+        <article class="portfolio-item" data-category="illustration">
+          <div class="portfolio-image" style="background-color: #fdf4e7;">
+            <div class="portfolio-placeholder" aria-hidden="true">
+              <svg viewBox="0 0 120 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="60" cy="38" r="22" fill="#ffb347" opacity="0.7"/>
+                <circle cx="60" cy="32" r="12" fill="#ff6b6b" opacity="0.85"/>
+                <path d="M38 55 Q60 35 82 55" stroke="#6bcb77" stroke-width="3" fill="none"/>
+                <circle cx="40" cy="25" r="6" fill="#4d96ff" opacity="0.6"/>
+                <circle cx="80" cy="20" r="8" fill="#c77dff" opacity="0.6"/>
+              </svg>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-category">Illustration</span>
+            <h3 class="portfolio-title">Fauna — Editorial Illustrations</h3>
+            <p class="portfolio-desc">A series of vibrant editorial illustrations created for a nature magazine's spring feature spread.</p>
+          </div>
+        </article>
+
+        <article class="portfolio-item" data-category="branding">
+          <div class="portfolio-image" style="background-color: #2d2d2d;">
+            <div class="portfolio-placeholder" aria-hidden="true">
+              <svg viewBox="0 0 120 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="60" cy="40" r="28" fill="none" stroke="#f5c518" stroke-width="3"/>
+                <circle cx="60" cy="40" r="20" fill="#f5c518" opacity="0.15"/>
+                <text x="51" y="44" font-size="11" fill="#f5c518" font-family="sans-serif" font-weight="bold">LUMI</text>
+              </svg>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-category">Branding</span>
+            <h3 class="portfolio-title">Lumi Studio — Rebrand</h3>
+            <p class="portfolio-desc">Full rebrand for a photography studio, including logo redesign, brand voice, stationery, and website direction.</p>
+          </div>
+        </article>
+
+        <article class="portfolio-item" data-category="print">
+          <div class="portfolio-image" style="background-color: #1c3a2a;">
+            <div class="portfolio-placeholder" aria-hidden="true">
+              <svg viewBox="0 0 120 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="15" y="12" width="90" height="56" rx="3" fill="#2d5a3d"/>
+                <rect x="22" y="20" width="38" height="40" rx="2" fill="#4a9060" opacity="0.6"/>
+                <rect x="66" y="20" width="32" height="8" rx="1" fill="white" opacity="0.9"/>
+                <rect x="66" y="32" width="24" height="3" rx="1" fill="#a8d8b4" opacity="0.7"/>
+                <rect x="66" y="39" width="28" height="3" rx="1" fill="#a8d8b4" opacity="0.7"/>
+                <rect x="66" y="46" width="20" height="3" rx="1" fill="#a8d8b4" opacity="0.7"/>
+              </svg>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-category">Print</span>
+            <h3 class="portfolio-title">Terra — Annual Report</h3>
+            <p class="portfolio-desc">Data-driven annual report design for an environmental nonprofit, balancing complex data with clear, engaging layout.</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section section-alt" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image-wrap">
+          <div class="about-image-placeholder" aria-label="Photo of Alex Rivera">
+            <svg viewBox="0 0 300 380" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect width="300" height="380" fill="#e8e0f5"/>
+              <circle cx="150" cy="130" r="60" fill="#9b72cf"/>
+              <ellipse cx="150" cy="310" rx="90" ry="70" fill="#9b72cf" opacity="0.7"/>
+            </svg>
+          </div>
+        </div>
+        <div class="about-content">
+          <p class="section-label">About Me</p>
+          <h2 class="section-title">Designing with purpose &amp; passion</h2>
+          <p class="about-text">
+            Hi, I'm Alex — a graphic designer based in New York with over 8 years of experience helping brands find their visual voice. I specialize in brand identity, print design, and digital illustration.
+          </p>
+          <p class="about-text">
+            My approach blends strategic thinking with a love of craft. Every project starts with understanding the story — then translating it into visuals that are both beautiful and purposeful.
+          </p>
+          <div class="skills-grid">
+            <div class="skill-item">
+              <span class="skill-icon" aria-hidden="true">✦</span>
+              <span>Brand Identity</span>
+            </div>
+            <div class="skill-item">
+              <span class="skill-icon" aria-hidden="true">✦</span>
+              <span>Print Design</span>
+            </div>
+            <div class="skill-item">
+              <span class="skill-icon" aria-hidden="true">✦</span>
+              <span>Typography</span>
+            </div>
+            <div class="skill-item">
+              <span class="skill-icon" aria-hidden="true">✦</span>
+              <span>Illustration</span>
+            </div>
+            <div class="skill-item">
+              <span class="skill-icon" aria-hidden="true">✦</span>
+              <span>UI / Digital Design</span>
+            </div>
+            <div class="skill-item">
+              <span class="skill-icon" aria-hidden="true">✦</span>
+              <span>Art Direction</span>
+            </div>
+          </div>
+          <div class="tools-row">
+            <span class="tool-tag">Adobe Illustrator</span>
+            <span class="tool-tag">Photoshop</span>
+            <span class="tool-tag">InDesign</span>
+            <span class="tool-tag">Figma</span>
+            <span class="tool-tag">After Effects</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section class="stats-section">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <span class="stat-number" data-target="8">0</span><span class="stat-suffix">+</span>
+          <p class="stat-label">Years of Experience</p>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="120">0</span><span class="stat-suffix">+</span>
+          <p class="stat-label">Projects Completed</p>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="45">0</span><span class="stat-suffix">+</span>
+          <p class="stat-label">Happy Clients</p>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="12">0</span><span class="stat-suffix"></span>
+          <p class="stat-label">Design Awards</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="contact-wrap">
+        <div class="contact-info">
+          <p class="section-label">Get in Touch</p>
+          <h2 class="section-title">Let's work together</h2>
+          <p class="contact-text">
+            Have a project in mind? I'd love to hear about it. Whether you're a startup looking for a fresh brand or an established company ready for a refresh — let's create something great.
+          </p>
+          <div class="contact-details">
+            <a href="mailto:hello@alexrivera.design" class="contact-detail-item">
+              <span class="contact-icon" aria-hidden="true">✉</span>
+              hello@alexrivera.design
+            </a>
+            <a href="tel:+12125550189" class="contact-detail-item">
+              <span class="contact-icon" aria-hidden="true">✆</span>
+              +1 (212) 555-0189
+            </a>
+            <span class="contact-detail-item">
+              <span class="contact-icon" aria-hidden="true">⊙</span>
+              New York, NY
+            </span>
+          </div>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Behance profile">Be</a>
+            <a href="#" class="social-link" aria-label="Dribbble profile">Dr</a>
+            <a href="#" class="social-link" aria-label="LinkedIn profile">in</a>
+            <a href="#" class="social-link" aria-label="Instagram profile">IG</a>
+          </div>
+        </div>
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-group">
+            <label for="name" class="form-label">Full Name</label>
+            <input type="text" id="name" name="name" class="form-input" placeholder="Jane Smith" required autocomplete="name" />
+            <span class="form-error" id="name-error" role="alert"></span>
+          </div>
+          <div class="form-group">
+            <label for="email" class="form-label">Email Address</label>
+            <input type="email" id="email" name="email" class="form-input" placeholder="jane@example.com" required autocomplete="email" />
+            <span class="form-error" id="email-error" role="alert"></span>
+          </div>
+          <div class="form-group">
+            <label for="project" class="form-label">Project Type</label>
+            <select id="project" name="project" class="form-input">
+              <option value="" disabled selected>Select a service…</option>
+              <option value="branding">Brand Identity</option>
+              <option value="print">Print Design</option>
+              <option value="digital">Digital / Social</option>
+              <option value="illustration">Illustration</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message" class="form-label">Message</label>
+            <textarea id="message" name="message" class="form-input form-textarea" placeholder="Tell me about your project…" required rows="5"></textarea>
+            <span class="form-error" id="message-error" role="alert"></span>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+          <p class="form-success" id="form-success" role="alert" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">&copy; 2026 Alex Rivera. All rights reserved.</p>
+      <a href="#hero" class="footer-back-top" aria-label="Back to top">↑ Top</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
